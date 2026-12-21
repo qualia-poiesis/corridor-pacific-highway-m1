@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/corridor-pacific-highway-m1-pbr.10d"
   gtop_q42: "dist/corridor-pacific-highway-m1-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:6e119c2fc7c2ba5bd08144aa57f280de6124e6cadf65c84660b4341e2ec741bc"
+  pre_upgrade_sha256: "6e119c2fc7c2ba5bd08144aa57f280de6124e6cadf65c84660b4341e2ec741bc"
