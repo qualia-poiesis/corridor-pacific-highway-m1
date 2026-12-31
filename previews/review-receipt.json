@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 59264,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-pacific-highway-m1\\dist\\corridor-pacific-highway-m1.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-pacific-highway-m1/dist/corridor-pacific-highway-m1.10d",
     "sha256": "18fb8865cd44ece7e1cd62463b0455e97f2299832a3429e045c76792599e69f0"
   },
   "textures": {
